@@ -1,0 +1,14 @@
+{
+  "target_rho0_low": -3.458,
+  "target_rho05_low": 3.618,
+  "target_rho1_low": 10.69,
+  "target_rho0_high": -3.773,
+  "target_rho1_high": 3.367,
+  "src_true_low": 10.69,
+  "src_measured_low": 14.121,
+  "src_true_high": 3.367,
+  "src_measured_high": 31.566,
+  "harmful_frac_rho0_low": 0.578,
+  "breakeven_rho_low": 0.244,
+  "breakeven_rho_high": 0.533
+}
